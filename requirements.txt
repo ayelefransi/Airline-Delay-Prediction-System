@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+jinja2
+pandas
+scikit-learn
+pydantic
+lightgbm
+joblib
+xgboost
+catboost
