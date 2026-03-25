@@ -1,4 +1,5 @@
 # Airline Delay Prediction System
+<img width="1912" height="847" alt="image" src="https://github.com/user-attachments/assets/5344c17a-0a27-4514-8cbc-31aafb4a5420" />
 
 A full-stack machine learning application built to predict the arrival delay of commercial flights (in minutes) based on routing, timing, and departure conditions.
 
